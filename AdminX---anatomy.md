@@ -26,4 +26,4 @@ The admin can have a "repository browser" to make it possible to install plugins
 _**Note:** Different backends are supported on adapter level, in [aurelia-api](https://github.com/SpoonX/aurelia-api). Sails is the default, but adapters for other backends (such as strongloop) can be built, too. As long as they follow the preset adapter API, all plugins should still work. Otherwise the plugin must define specific adapters as dependency._
 
 ## Templates
-_Figure out a way to unify the user interface in some way._
+_Figure out a way to unify the user interface in some way. Perhaps everything is a component? Use less /scss with variables to force same colors? Bootstrap did a nice job with this._
