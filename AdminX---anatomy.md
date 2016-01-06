@@ -23,7 +23,7 @@ There will be a _plugin_ plugin. Yes, a plugin called plugin. This plugin will t
 #### Mid-rant-rant
 The admin can have a "repository browser" to make it possible to install plugins from a UI. We could use npm and jspm to install the deps as needed. __However__, we still have to figure out how to exactly do this. If we really use npm and jspm, we might cause conflicts. Or won't be able to persist the dependencies to VC. We could store the plugins in the database, and use npm to create our own dependency system (so we don't conflict with other dependencies).
 
-_**Note:** Different backends are supported on adapter level, in [aurelia-api](https://github.com/SpoonX/aurelia-api). Sails is the default, but adapters for other backends (such as strongloop) can be built, too. As long as they follow the preset adapter API, all plugins _should_ still work. Otherwise the plugin must define specific adapters as dependency._
+_**Note:** Different backends are supported on adapter level, in [aurelia-api](https://github.com/SpoonX/aurelia-api). Sails is the default, but adapters for other backends (such as strongloop) can be built, too. As long as they follow the preset adapter API, all plugins should still work. Otherwise the plugin must define specific adapters as dependency._
 
 ## Templates
-_Figure out a way to unify the user interface in some way.
+_Figure out a way to unify the user interface in some way._
